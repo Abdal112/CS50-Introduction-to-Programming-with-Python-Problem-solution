@@ -1,0 +1,16 @@
+def main():
+
+   word = input("which words you want to convert to lowcase?")
+   word = word.lower()
+   print(word)
+
+
+
+
+
+
+
+
+
+
+main()
