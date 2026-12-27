@@ -1,0 +1,22 @@
+## Playback Speed
+
+Replace spaces in user input with `...` to simulate pauses between words.
+
+### Specification
+In `playback.py`, write a Python program that:
+- Prompts the user for input.
+- Replaces every space (`" "`) with `"..."` (e.g., `str.replace(" ", "...")`).
+- Prints the resulting string.
+
+### Examples
+| Input | Expected Output |
+| --- | --- |
+| `This is CS50` | `This...is...CS50` |
+| `This is our week on functions` | `This...is...our...week...on...functions` |
+| `Let's implement a function called hello` | `Let's...implement...a...function...called...hello` |
+
+### Usage
+```bash
+mkdir playback && cd playback
+code playback.py
+python playback.py

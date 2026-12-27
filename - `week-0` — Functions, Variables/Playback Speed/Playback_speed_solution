@@ -1,0 +1,11 @@
+
+def main():
+
+    spacetopoints = input("i will convert any space to points, try me:")
+    spacetopoints = spacetopoints.replace(" ","...")
+    print(spacetopoints)
+
+
+
+
+main()
