@@ -1,0 +1,21 @@
+## Tip Calculator
+
+Calculate a restaurant tip from a formatted dollar amount and percentage.
+
+### Specification
+In `tip.py`, implement two helper functions used by `main()`:
+- `dollars_to_float(d)`: removes the leading `$` and returns the meal cost as a `float` (e.g., `$50.00` → `50.0`).
+- `percent_to_float(p)`: removes the trailing `%` and returns the tip rate as a decimal `float` (e.g., `15%` → `0.15`).
+
+### Examples
+| Meal Cost | Tip % | Expected Output |
+| --- | --- | --- |
+| `$50.00` | `15%` | `Leave $7.50` |
+| `$100.00` | `18%` | `Leave $18.00` |
+| `$15.00` | `25%` | `Leave $3.75` |
+
+### Usage
+```bash
+mkdir tip && cd tip
+code tip.py
+python tip.py
