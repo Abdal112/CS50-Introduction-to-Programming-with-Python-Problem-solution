@@ -1,0 +1,12 @@
+def main():
+
+     mass = int (input(" Enter mass please:"))
+
+     lightspeed = int (300000000)
+
+     E = int(mass*(lightspeed*lightspeed))
+     print("E:", E)
+
+
+
+main()

@@ -1,0 +1,22 @@
+## Einstein
+
+Calculate mass–energy equivalence using $E = mc^2$.
+
+### Specification
+In `einstein.py`, write a Python program that:
+- Prompts the user for mass $m$ as an integer (in kilograms).
+- Computes energy $E$ in Joules using $c = 300{,}000{,}000\text{ m/s}$ (`300000000`).
+- Prints $E$ as an integer.
+
+### Examples
+| Input (kg) | Expected Output (J) |
+| --- | --- |
+| `1` | `90000000000000000` |
+| `14` | `1260000000000000000` |
+| `50` | `4500000000000000000` |
+
+### Usage
+```bash
+mkdir einstein && cd einstein
+code einstein.py
+python einstein.py
